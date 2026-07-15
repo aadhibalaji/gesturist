@@ -1,0 +1,13 @@
+/Users/aadhityabalaji/gestureCV/Sources/App/AppActivator.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/CalibrationFlowView.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/CameraPreviewView.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/ContentView.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/DebugView.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/DemoTemplates.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/DiagnosticsPanel.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/GestureControlApp.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/GesturePipeline.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/GestureTemplateStore.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/LiveCameraFeedView.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/MatchFeedbackOverlay.swift
+/Users/aadhityabalaji/gestureCV/Sources/App/SkeletonOverlay.swift

@@ -1,0 +1,23 @@
+{
+  "": {
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/master.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/ActionExecuting.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/GestureAction.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/LiveActionExecutor.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.swiftdeps"
+  }
+}

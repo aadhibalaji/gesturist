@@ -1,0 +1,77 @@
+{
+  "": {
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/master.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CalibrationSession.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraPreviewProviding.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraSource.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/FeatureExtractor.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureClassifier.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureTemplate.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandLandmarkFrame.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandSkeleton.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/LiveCameraSource.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/RecognitionStateMachine.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/ReplayCameraSource.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/SyntheticHandPoseFactory.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swiftdeps"
+  }
+}

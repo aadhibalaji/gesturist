@@ -1,0 +1,41 @@
+{
+  "": {
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/master.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/CalibrationSessionTests.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/EndToEndPipelineTests.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/FeatureExtractorTests.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/GestureClassifierTests.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/RecognitionStateMachineTests.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/Support/FixtureLocator.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator.swiftdeps"
+  }
+}

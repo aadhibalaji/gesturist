@@ -1,0 +1,1891 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.xctest/Contents/MacOS/GestureCVPackageTests",
+      "packagePath" : "/Users/aadhityabalaji/gestureCV",
+      "productName" : "GestureCVPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.ActionBridge-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/sources",
+      "importPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/ActionExecuting.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/GestureAction.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/LiveActionExecutor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ActionBridge",
+      "moduleOutputPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/ActionBridge.swiftmodule",
+      "objects" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionBridge-Swift.h",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gesturecv"
+      ],
+      "outputFileMapPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/ActionBridge.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/ActionExecuting.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/GestureAction.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/LiveActionExecutor.swift"
+      ],
+      "tempsPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GestureCVPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/sources",
+      "importPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngineTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GestureCVPackageTests",
+      "moduleOutputPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureCVPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/GestureCVPackageTests-Swift.h",
+        "-color-diagnostics",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gesturecv"
+      ],
+      "outputFileMapPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureCVPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GestureControlApp-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/sources",
+      "importPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/AppActivator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/CalibrationFlowView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/CameraPreviewView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/DebugView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/DemoTemplates.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/DiagnosticsPanel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/GestureControlApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/GesturePipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/GestureTemplateStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/LiveCameraFeedView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/MatchFeedbackOverlay.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/SkeletonOverlay.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/ActionBridge.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "GestureControlApp",
+      "moduleOutputPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureControlApp.swiftmodule",
+      "objects" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "GestureControlApp_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gesturecv"
+      ],
+      "outputFileMapPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureControlApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/aadhityabalaji/gestureCV/Sources/App/AppActivator.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/CalibrationFlowView.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/CameraPreviewView.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/ContentView.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/DebugView.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/DemoTemplates.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/DiagnosticsPanel.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/GestureControlApp.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/GesturePipeline.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/GestureTemplateStore.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/LiveCameraFeedView.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/MatchFeedbackOverlay.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/App/SkeletonOverlay.swift"
+      ],
+      "tempsPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GestureEngine-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/sources",
+      "importPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CalibrationSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraPreviewProviding.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraSource.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/FeatureExtractor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureClassifier.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureTemplate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandLandmarkFrame.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandSkeleton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/LiveCameraSource.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/RecognitionStateMachine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/ReplayCameraSource.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/SyntheticHandPoseFactory.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GestureEngine",
+      "moduleOutputPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngine.swiftmodule",
+      "objects" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureEngine-Swift.h",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gesturecv"
+      ],
+      "outputFileMapPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngine.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CalibrationSession.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraPreviewProviding.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraSource.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/FeatureExtractor.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureClassifier.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureTemplate.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandLandmarkFrame.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandSkeleton.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/LiveCameraSource.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/RecognitionStateMachine.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/ReplayCameraSource.swift",
+        "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/SyntheticHandPoseFactory.swift"
+      ],
+      "tempsPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.GestureEngineTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/sources",
+      "importPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/CalibrationSessionTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/EndToEndPipelineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/FeatureExtractorTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/GestureClassifierTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/RecognitionStateMachineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/Support/FixtureLocator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/ActionBridge.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "GestureEngineTests",
+      "moduleOutputPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngineTests.swiftmodule",
+      "objects" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests.swift.o",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gesturecv"
+      ],
+      "outputFileMapPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngineTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/CalibrationSessionTests.swift",
+        "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/EndToEndPipelineTests.swift",
+        "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/FeatureExtractorTests.swift",
+        "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/GestureClassifierTests.swift",
+        "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/RecognitionStateMachineTests.swift",
+        "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/Support/FixtureLocator.swift"
+      ],
+      "tempsPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.gesture-record-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/sources",
+      "importPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tools/gesture-record/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/GestureEngine.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "gesture_record",
+      "moduleOutputPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/gesture_record.swiftmodule",
+      "objects" : [
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "gesture_record_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gesturecv"
+      ],
+      "outputFileMapPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules/gesture_record.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/aadhityabalaji/gestureCV/Tools/gesture-record/main.swift"
+      ],
+      "tempsPath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "ActionBridge" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "ActionBridge",
+      "-package-name",
+      "gesturecv",
+      "-incremental",
+      "-c",
+      "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/ActionExecuting.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/GestureAction.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/LiveActionExecutor.swift",
+      "-I",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionBridge-Swift.h",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gesturecv",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "GestureCVPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GestureCVPackageTests",
+      "-package-name",
+      "gesturecv",
+      "-incremental",
+      "-c",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/GestureCVPackageTests-Swift.h",
+      "-color-diagnostics",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gesturecv",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "GestureControlApp" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GestureControlApp",
+      "-package-name",
+      "gesturecv",
+      "-incremental",
+      "-c",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/AppActivator.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/CalibrationFlowView.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/CameraPreviewView.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/ContentView.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/DebugView.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/DemoTemplates.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/DiagnosticsPanel.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/GestureControlApp.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/GesturePipeline.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/GestureTemplateStore.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/LiveCameraFeedView.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/MatchFeedbackOverlay.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/App/SkeletonOverlay.swift",
+      "-I",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "GestureControlApp_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gesturecv",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "GestureEngine" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GestureEngine",
+      "-package-name",
+      "gesturecv",
+      "-incremental",
+      "-c",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CalibrationSession.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraPreviewProviding.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraSource.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/FeatureExtractor.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureClassifier.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureTemplate.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandLandmarkFrame.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandSkeleton.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/LiveCameraSource.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/RecognitionStateMachine.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/ReplayCameraSource.swift",
+      "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/SyntheticHandPoseFactory.swift",
+      "-I",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureEngine-Swift.h",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gesturecv",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "GestureEngineTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GestureEngineTests",
+      "-package-name",
+      "gesturecv",
+      "-incremental",
+      "-c",
+      "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/CalibrationSessionTests.swift",
+      "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/EndToEndPipelineTests.swift",
+      "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/FeatureExtractorTests.swift",
+      "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/GestureClassifierTests.swift",
+      "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/RecognitionStateMachineTests.swift",
+      "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/Support/FixtureLocator.swift",
+      "-I",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gesturecv",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "gesture_record" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "gesture_record",
+      "-package-name",
+      "gesturecv",
+      "-incremental",
+      "-c",
+      "/Users/aadhityabalaji/gestureCV/Tools/gesture-record/main.swift",
+      "-I",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "gesture_record_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gesturecv",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "ActionBridge" : [
+
+    ],
+    "GestureCVPackageTests" : [
+      "GestureEngineTests",
+      "ActionBridge",
+      "GestureEngine"
+    ],
+    "GestureControlApp" : [
+      "ActionBridge",
+      "GestureEngine"
+    ],
+    "GestureEngine" : [
+
+    ],
+    "GestureEngineTests" : [
+      "ActionBridge",
+      "GestureEngine"
+    ],
+    "gesture_record" : [
+      "GestureEngine"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/ActionExecuting.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/GestureAction.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/ActionBridge/LiveActionExecutor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/sources"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/sources"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/CalibrationSessionTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/EndToEndPipelineTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FeatureExtractorTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/FixtureLocator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/GestureClassifierTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/RecognitionStateMachineTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp-entitlement.plist"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/AppActivator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/CalibrationFlowView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/CameraPreviewView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/DebugView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/DemoTemplates.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/DiagnosticsPanel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/GestureControlApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/GesturePipeline.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/GestureTemplateStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/LiveCameraFeedView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/MatchFeedbackOverlay.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/App/SkeletonOverlay.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/sources"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionExecuting.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/GestureAction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/LiveActionExecutor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.product/Objects.LinkFileList"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CalibrationSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraPreviewProviding.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraSource.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/FeatureExtractor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureClassifier.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureTemplate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandLandmarkFrame.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandSkeleton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/LiveCameraSource.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/RecognitionStateMachine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/ReplayCameraSource.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/SyntheticHandPoseFactory.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/sources"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/CalibrationSessionTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/EndToEndPipelineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/FeatureExtractorTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/GestureClassifierTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/RecognitionStateMachineTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tests/GestureEngineTests/Support/FixtureLocator.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngineTests.build/sources"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture-record-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture-record-entitlement.plist"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture-record.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CalibrationSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraPreviewProviding.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/CameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/FeatureExtractor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureClassifier.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandLandmarkFrame.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/HandSkeleton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/LiveCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/RecognitionStateMachine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/ReplayCameraSource.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/SyntheticHandPoseFactory.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture-record.product/Objects.LinkFileList"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/aadhityabalaji/gestureCV/Tools/gesture-record/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/sources"
+    },
+    "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

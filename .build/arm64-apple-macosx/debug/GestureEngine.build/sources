@@ -1,0 +1,12 @@
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CalibrationSession.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraPreviewProviding.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/CameraSource.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/FeatureExtractor.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureClassifier.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/GestureTemplate.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandLandmarkFrame.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/HandSkeleton.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/LiveCameraSource.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/RecognitionStateMachine.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/ReplayCameraSource.swift
+/Users/aadhityabalaji/gestureCV/Sources/GestureEngine/SyntheticHandPoseFactory.swift

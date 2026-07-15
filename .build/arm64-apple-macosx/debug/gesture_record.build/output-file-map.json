@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/master.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Tools/gesture-record/main.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/gesture_record.build/main.swiftdeps"
+  }
+}

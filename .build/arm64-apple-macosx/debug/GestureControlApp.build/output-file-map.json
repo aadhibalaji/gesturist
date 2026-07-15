@@ -1,0 +1,83 @@
+{
+  "": {
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/master.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/AppActivator.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/AppActivator.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/CalibrationFlowView.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CalibrationFlowView.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/CameraPreviewView.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/CameraPreviewView.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/ContentView.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/ContentView.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/DebugView.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DebugView.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/DemoTemplates.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DemoTemplates.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/DiagnosticsPanel.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/DiagnosticsPanel.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/GestureControlApp.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureControlApp.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/GesturePipeline.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GesturePipeline.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/GestureTemplateStore.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/GestureTemplateStore.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/LiveCameraFeedView.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/LiveCameraFeedView.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/MatchFeedbackOverlay.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/MatchFeedbackOverlay.swiftdeps"
+  },
+  "/Users/aadhityabalaji/gestureCV/Sources/App/SkeletonOverlay.swift": {
+    "dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay.d",
+    "object": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay.swift.o",
+    "swiftmodule": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay~partial.swiftmodule",
+    "swift-dependencies": "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureControlApp.build/SkeletonOverlay.swiftdeps"
+  }
+}

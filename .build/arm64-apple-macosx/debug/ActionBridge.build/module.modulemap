@@ -1,0 +1,4 @@
+module ActionBridge {
+    header "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/ActionBridge.build/ActionBridge-Swift.h"
+    requires objc
+}

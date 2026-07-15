@@ -1,0 +1,4 @@
+module GestureCVPackageTests {
+    header "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureCVPackageTests.build/GestureCVPackageTests-Swift.h"
+    requires objc
+}

@@ -1,0 +1,4 @@
+module GestureEngine {
+    header "/Users/aadhityabalaji/gestureCV/.build/arm64-apple-macosx/debug/GestureEngine.build/GestureEngine-Swift.h"
+    requires objc
+}
